@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px;
+      background-color: #E6F8E0;
+      color: #203c32;
+      text-align: center;
+      font-family: "Microsoft YaHei", sans-serif;
+      line-height: 1.7;
+    }
+    .page {
+      display: inline-block;
+      background-color: #E6F8E0;
+      box-shadow: 0 0 30px rgba(80, 58, 35, 0.25);
+      text-align: left;
+      max-width: 720px;
+    }
+    .hero, .section, .notice { padding: 24px 36px; }
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding-top: 28px;
+      padding-bottom: 32px;
+      background: #173e34;
+      color: #fff9e7;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin: 0;
+      font-family: Georgia, "Songti SC", SimSun, serif;
+      line-height: 1.35;
+    }
+    h1 { position: relative; color: #d6e9be; font-size: 25px; }
+    h1::first-line { color: #fff9e7; font-size: 38px; }
+    h2, h3 { font-size: 23px; }
+    p { margin: 9px 0 0; }
+    .organizer { margin-bottom: 16px; color: #d6e9be; font-size: 14px; letter-spacing: 2px; }
+    .books { position: absolute; right: 36px; bottom: 32px; width: 105px; height: 85px; border-bottom: 3px solid #dfd9ab; }
+    .book { position: absolute; bottom: 0; width: 19px; background: #c5dbad; border-top: 6px double #355244; }
+    .short { left: 5px; height: 53px; }
+    .tall { left: 27px; height: 75px; background: #eec48f; }
+    .lean { left: 69px; height: 66px; transform: rotate(-18deg); transform-origin: bottom left; }
+    .section { border-bottom: 1px solid #bfd7b9; }
+    p::first-letter { font-weight: bold; }
+    div::first-line { letter-spacing: 0.015em; }
+    .organizer::first-line { font-weight: bold; }
+    p#intro { margin-top: 14px; font-weight: bold; color: #315e3a; }
+    table { width: 100%; margin-top: 14px; border-collapse: collapse; font-size: 15px; }
+    th, td { padding: 9px 8px; border-bottom: 1px solid #bfd7b9; text-align: left; }
+    th { background: #d1e8c9; }
+    a:link { color: #245d55; }
+    a:visited { color: #624b68; }
+    div table a { text-decoration: underline dotted; text-underline-offset: 4px; }
+    .links { display: flex; flex-wrap: wrap; gap: 8px 26px; margin-top: 8px; }
+    .links a { text-underline-offset: 4px; font-weight: bold; }
+    a.red { color: #923e35; }
+    a.blue { color: #205b77; }
+    a:hover { background-color: #c6e2bd; text-decoration: underline; }
+    a:active { background-color: #efd3a2; }
+    a:focus-visible { outline: 2px solid #945831; outline-offset: 3px; }
+    .notice { background: #d7ebcf; }
+    .notice p { margin-top: 12px; }
+    .notice p::first-line { font-weight: bold; }
+    @media (max-width: 560px) {
+      body { padding: 8px; }
+      .hero, .section, .notice { padding: 20px 16px; }
+      .books { display: none; }
+      h1 { font-size: 22px; }
+      h1::first-line { font-size: 30px; }
+      table { font-size: 14px; }
+      th, td { padding: 7px 4px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="hero">
+      <div class="organizer">晚风口琴社 · 招新共读活动</div>
+      <div class="books" aria-hidden="true">
+        <div class="book short"></div><div class="book tall"></div><div class="book lean"></div>
+      </div>
+      <h1>外语读本交流夜 ·<br>Foreign Book Meetup</h1>
+    </div>
+
+    <div class="section">
+      <h2 id="intro">今晚，一起读出声</h2>
+      <p>这周五，晚风口琴社邀你带一本喜欢的外语读本来。翻到夹着书签的那一页，和同桌分角色读一段对话。想试试配乐朗读的话，可以请社员用口琴为你吹一段前奏。</p>
+      <p lang="en">Bring a book you love and read us a line that stayed with you.</p>
+      <p id="intro">周五 19:00 在学生活动中心阅览室集合。第一次读原文也欢迎，可以先听一轮，再挑一句试读。</p>
+    </div>
+
+    <div class="section">
+      <h3>活动报名信息</h3>
+      <table aria-label="领读报名者及分组信息">
+        <tr><th scope="col">报名者</th><th scope="col">所选读本</th><th scope="col">语言等级</th><th scope="col">交流小组</th></tr>
+        <tr><td>Oliver</td><td>《小王子》英文版</td><td>英语 A2</td><td><a href="#pair">双人对读</a></td></tr>
+        <tr><td>林悦</td><td>《夏洛的网》英文版</td><td>英语 B1</td><td><a href="#circle">圆桌领读</a></td></tr>
+        <tr><td>Sofia</td><td>《秘密花园》英文版</td><td>英语 B2</td><td><a href="#music">配乐朗读</a></td></tr>
+      </table>
+    </div>
+
+    <div class="section">
+      <h3>活动链接</h3>
+      <div class="links">
+        <a class="red" href="https://ke-xe.github.io/WebWork2/xu-0407-work2.html">查看往期活动照片</a>
+        <a class="blue" href="https://ke-xe.github.io/WebWork2/xu-0407-work2.html">在线咨询活动详情</a>
+      </div>
+    </div>
+
+    <div class="notice">
+      <h3>分组公告</h3>
+      <p id="pair">双人对读 · 19:10<br>两人共用一本书，各挑一个角色，交换读一遍小王子和狐狸的对话。</p>
+      <p id="circle">圆桌领读 · 19:30<br>从夏洛写下的第一个词聊起。想听哪一段，可以把页码递给领读人。</p>
+      <p id="music">配乐朗读 · 19:50<br>Sofia 会从《秘密花园》里选一段描写春天的文字。朗读前，大家先听社员用口琴吹两段前奏，再为这一页选一段。</p>
+    </div>
+  </div>
+</body>
+</html>
